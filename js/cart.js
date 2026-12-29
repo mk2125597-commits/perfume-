@@ -75,7 +75,7 @@ function updateCartQuantity(productId, delta) {
 function getCartTotals() {
   const cart = getCart();
   const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-  const shipping = subtotal > 0 ? (subtotal >= 250 ? 0 : 15) : 0;
+  const shipping = subtotal > 0 ? (subtotal >= 70000 ? 0 : 500) : 0;
   const total = subtotal + shipping;
   const count = cart.reduce((sum, item) => sum + item.qty, 0);
   return { subtotal, shipping, total, count };
@@ -120,12 +120,12 @@ function buildWhatsAppOrderUrl(customer, cart, totals, phone = WHATSAPP_PHONE) {
     `*Order Items:*`
   ];
   cart.forEach(item => {
-    lines.push(`• ${item.name} (${item.qty}x) — $${(item.price * item.qty).toFixed(2)}`);
+    lines.push(`• ${item.name} (${item.qty}x) — Rs. ${(item.price * item.qty).toLocaleString()}`);
   });
   lines.push(``);
-  lines.push(`*Subtotal:* $${totals.subtotal.toFixed(2)}`);
-  lines.push(`*Shipping:* ${totals.shipping === 0 ? 'Complimentary' : '$' + totals.shipping.toFixed(2)}`);
-  lines.push(`*Total:* $${totals.total.toFixed(2)}`);
+  lines.push(`*Subtotal:* Rs. ${totals.subtotal.toLocaleString()}`);
+  lines.push(`*Shipping:* ${totals.shipping === 0 ? 'Complimentary' : 'Rs. ' + totals.shipping.toLocaleString()}`);
+  lines.push(`*Total:* Rs. ${totals.total.toLocaleString()}`);
   if (customer.notes) {
     lines.push(`*Notes:* ${customer.notes}`);
   }

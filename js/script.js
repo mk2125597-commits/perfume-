@@ -97,8 +97,8 @@ function createProductCardHTML(product) {
           ${'★'.repeat(Math.round(product.rating))} <span>(${product.reviews})</span>
         </div>
         <div class="product-price-row">
-          <span class="price-current">$${product.price.toFixed(2)}</span>
-          <span class="price-original">$${product.originalPrice.toFixed(2)}</span>
+          <span class="price-current">Rs. ${product.price.toLocaleString()}</span>
+          <span class="price-original">Rs. ${product.originalPrice.toLocaleString()}</span>
         </div>
         <div class="product-actions">
           <button class="btn btn-outline btn-sm add-to-cart-btn" data-id="${product.id}">Add to Cart</button>
@@ -160,8 +160,8 @@ function openQuickView(productId) {
         <h2 style="font-family:var(--font-display);font-size:2rem;margin:6px 0 10px;">${product.name}</h2>
         <div class="product-rating">${'★'.repeat(Math.round(product.rating))} <span>(${product.reviews} reviews)</span></div>
         <div class="product-price-row" style="margin:12px 0 16px;">
-          <span class="price-current" style="font-size:1.4rem;">$${product.price.toFixed(2)}</span>
-          <span class="price-original">$${product.originalPrice.toFixed(2)}</span>
+          <span class="price-current" style="font-size:1.4rem;">Rs. ${product.price.toLocaleString()}</span>
+          <span class="price-original">Rs. ${product.originalPrice.toLocaleString()}</span>
         </div>
         <p style="color:var(--cream-muted);font-size:0.9rem;margin-bottom:20px;">${product.description}</p>
         <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:24px;">
@@ -308,8 +308,8 @@ function initProductDetailPage() {
           ${'★'.repeat(Math.round(product.rating))} <span>${product.rating} (${product.reviews} verified reviews)</span>
         </div>
         <div class="product-price-row" style="margin-bottom:22px;">
-          <span class="price-current" style="font-size:1.8rem;color:var(--gold-primary);">$${product.price.toFixed(2)}</span>
-          <span class="price-original" style="font-size:1.1rem;">$${product.originalPrice.toFixed(2)}</span>
+          <span class="price-current" style="font-size:1.8rem;color:var(--gold-primary);">Rs. ${product.price.toLocaleString()}</span>
+          <span class="price-original" style="font-size:1.1rem;">Rs. ${product.originalPrice.toLocaleString()}</span>
         </div>
         <p style="color:var(--cream-muted);margin-bottom:24px;">${product.description}</p>
         <div class="detail-meta">
@@ -375,7 +375,7 @@ function initCartPage() {
         <div>
           <div class="product-category">${item.category}</div>
           <h3 class="product-title"><a href="product.html?id=${item.id}">${item.name}</a></h3>
-          <div style="color:var(--gold-primary);font-weight:600;margin-bottom:10px;">$${item.price.toFixed(2)}</div>
+          <div style="color:var(--gold-primary);font-weight:600;margin-bottom:10px;">Rs. ${item.price.toLocaleString()}</div>
           <div class="qty-control">
             <button class="qty-btn qty-dec" data-id="${item.id}" aria-label="Decrease quantity">−</button>
             <span class="qty-val">${item.qty}</span>
@@ -383,7 +383,7 @@ function initCartPage() {
           </div>
         </div>
         <div style="text-align:right;">
-          <div style="font-weight:600;margin-bottom:12px;">$${(item.price * item.qty).toFixed(2)}</div>
+          <div style="font-weight:600;margin-bottom:12px;">Rs. ${(item.price * item.qty).toLocaleString()}</div>
           <button class="btn btn-ghost btn-sm remove-item-btn" data-id="${item.id}">Remove</button>
         </div>
       </div>
@@ -392,9 +392,9 @@ function initCartPage() {
     summaryContainer.innerHTML = `
       <div class="summary-card">
         <h3 style="font-family:var(--font-display);font-size:1.6rem;margin-bottom:20px;">Order Summary</h3>
-        <div class="summary-row"><span>Items (${totals.count})</span><span>$${totals.subtotal.toFixed(2)}</span></div>
+        <div class="summary-row"><span>Items (${totals.count})</span><span>Rs. ${totals.subtotal.toLocaleString()}</span></div>
         <div class="summary-row"><span>Shipping</span><span>${totals.shipping === 0 ? 'Complimentary' : '$' + totals.shipping.toFixed(2)}</span></div>
-        <div class="summary-row summary-total"><span>Total</span><span>$${totals.total.toFixed(2)}</span></div>
+        <div class="summary-row summary-total"><span>Total</span><span>Rs. ${totals.total.toLocaleString()}</span></div>
         <a href="checkout.html" class="btn btn-primary btn-block" style="margin-top:20px;">Proceed to Checkout</a>
       </div>
     `;
@@ -436,11 +436,11 @@ function initCheckoutPage() {
         ${cart.map(i => `
           <div class="summary-row">
             <span>${i.name} × ${i.qty}</span>
-            <span>$${(i.price * i.qty).toFixed(2)}</span>
+            <span>Rs. ${(i.price * i.qty).toLocaleString()}</span>
           </div>
         `).join('')}
         <div class="summary-row" style="margin-top:14px;"><span>Shipping</span><span>${totals.shipping === 0 ? 'Complimentary' : '$' + totals.shipping.toFixed(2)}</span></div>
-        <div class="summary-row summary-total"><span>Total</span><span>$${totals.total.toFixed(2)}</span></div>
+        <div class="summary-row summary-total"><span>Total</span><span>Rs. ${totals.total.toLocaleString()}</span></div>
       </div>
     `;
   }
