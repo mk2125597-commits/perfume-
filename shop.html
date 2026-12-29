@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All Fragrances — NOIRÉ PERFUMES</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="page-loader" class="page-loader">
+    <div class="loader-brand">NOIRÉ</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-main">NOIRÉ</span>
+        <span class="nav-logo-sub">Parfums de Luxe</span>
+      </a>
+      <nav>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html" class="active">Shop</a></li>
+          <li><a href="shop.html?category=Men">Men</a></li>
+          <li><a href="shop.html?category=Women">Women</a></li>
+          <li><a href="shop.html?category=Unisex">Unisex</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <form id="nav-search-form" class="nav-search-box">
+          <input type="text" id="nav-search-input" class="nav-search-input" placeholder="Search scents...">
+          <button type="submit" class="nav-search-btn" aria-label="Search">🔍</button>
+        </form>
+        <a href="cart.html" class="nav-icon-btn" aria-label="Shopping Cart">
+          🛍
+          <span class="badge-count cart-count-badge" style="display:none;">0</span>
+        </a>
+        <button id="hamburger-btn" class="hamburger" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <span class="section-eyebrow">The Collection</span>
+      <h1 class="section-title">Haute Parfumerie</h1>
+      <p class="section-subtitle">Explore all 12 signature extraits de parfum crafted with rare, ethically sourced ingredients.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="shop-controls">
+        <div class="filter-pills">
+          <button class="filter-pill active" data-category="All">All</button>
+          <button class="filter-pill" data-category="Men">Men</button>
+          <button class="filter-pill" data-category="Women">Women</button>
+          <button class="filter-pill" data-category="Unisex">Unisex</button>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+          <input type="text" id="shop-search-input" class="form-control" style="width:210px;padding:8px 14px;" placeholder="Filter by name or note...">
+          <select id="sort-select" class="sort-select" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Highest Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="results-count" style="color:var(--text-muted);font-size:0.85rem;margin-bottom:24px;"></p>
+      <div id="shop-grid" class="products-grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 NOIRÉ PERFUMES. All rights reserved.</span>
+        <a href="index.html">Return Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

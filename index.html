@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOIRÉ PERFUMES — Haute Parfumerie | Discover Your Signature Scent</title>
+  <meta name="description" content="NOIRÉ PERFUMES — International luxury fragrance house crafting rare, long-lasting extraits de parfum for Men, Women, and Unisex.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Page Loader -->
+  <div id="page-loader" class="page-loader">
+    <div class="loader-brand">NOIRÉ</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-main">NOIRÉ</span>
+        <span class="nav-logo-sub">Parfums de Luxe</span>
+      </a>
+
+      <nav>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="shop.html?category=Men">Men</a></li>
+          <li><a href="shop.html?category=Women">Women</a></li>
+          <li><a href="shop.html?category=Unisex">Unisex</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <form id="nav-search-form" class="nav-search-box">
+          <input type="text" id="nav-search-input" class="nav-search-input" placeholder="Search scents...">
+          <button type="submit" class="nav-search-btn" aria-label="Search">🔍</button>
+        </form>
+        <a href="cart.html" class="nav-icon-btn" aria-label="Shopping Cart">
+          🛍
+          <span class="badge-count cart-count-badge" style="display:none;">0</span>
+        </a>
+        <button id="hamburger-btn" class="hamburger" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-eyebrow">Haute Parfumerie • Paris &amp; Grasse</div>
+      <h1 class="hero-title">DISCOVER YOUR <span>SIGNATURE</span> SCENT</h1>
+      <p class="hero-desc">
+        Rare botanicals, aged Cambodian oud, and luminous ambergris—hand-blended in small batches for an unforgettable, lingering trail.
+      </p>
+      <div class="hero-cta">
+        <a href="shop.html" class="btn btn-primary">Shop Now</a>
+        <a href="#collections" class="btn btn-outline">Explore Collection</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">32%</div>
+          <div class="hero-stat-label">Extrait Concentration</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">12+</div>
+          <div class="hero-stat-label">Signature Creations</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">48H</div>
+          <div class="hero-stat-label">Skin Longevity</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Collections -->
+  <section id="collections" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Curated Houses</span>
+        <h2 class="section-title">Featured Collections</h2>
+        <div class="gold-divider"></div>
+      </div>
+      <div class="collections-grid">
+        <a href="shop.html?category=Men" class="collection-card">
+          <img src="images/perfume-1.png" alt="Men's Luxury Collection">
+          <div class="collection-overlay">
+            <span class="collection-tag">Pour Homme</span>
+            <h3 class="collection-name">Noir Masculin</h3>
+            <span class="collection-link">Explore Men →</span>
+          </div>
+        </a>
+        <a href="shop.html?category=Women" class="collection-card">
+          <img src="images/perfume-2.png" alt="Women's Luxury Collection">
+          <div class="collection-overlay">
+            <span class="collection-tag">Pour Femme</span>
+            <h3 class="collection-name">Velours Floral</h3>
+            <span class="collection-link">Explore Women →</span>
+          </div>
+        </a>
+        <a href="shop.html?category=Unisex" class="collection-card">
+          <img src="images/perfume-3.png" alt="Unisex Luxury Collection">
+          <div class="collection-overlay">
+            <span class="collection-tag">L'Atelier Privé</span>
+            <h3 class="collection-name">Unisex Extraits</h3>
+            <span class="collection-link">Explore Unisex →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best-Selling Perfumes -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Most Coveted</span>
+        <h2 class="section-title">Best-Selling Perfumes</h2>
+        <p class="section-subtitle">Our most celebrated creations, adored by connoisseurs worldwide.</p>
+        <div class="gold-divider"></div>
+      </div>
+      <div id="bestsellers-grid" class="products-grid"></div>
+    </div>
+  </section>
+
+  <!-- Special Discount Banner -->
+  <section class="promo-banner">
+    <div class="container">
+      <span class="section-eyebrow">Private Privilege</span>
+      <h2 class="section-title">Complimentary Luxury Gift Wrapping &amp; 15% Off</h2>
+      <p class="section-subtitle">Enjoy complimentary express shipping on orders over $250 and an exclusive privilege on your first acquisition.</p>
+      <div class="promo-code">USE CODE: NOIRE15</div>
+      <div>
+        <a href="shop.html" class="btn btn-primary">Claim Privilege</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Arrivals -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Just Unveiled</span>
+        <h2 class="section-title">New Arrivals</h2>
+        <p class="section-subtitle">The latest olfactory compositions from our Grasse atelier.</p>
+        <div class="gold-divider"></div>
+      </div>
+      <div id="new-arrivals-grid" class="products-grid"></div>
+    </div>
+  </section>
+
+  <!-- Customer Testimonials -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Clientele Impressions</span>
+        <h2 class="section-title">Words of Distinction</h2>
+        <div class="gold-divider"></div>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">"Oud Impérial is extraordinary. Two sprays last effortlessly through an entire evening gala, and the dry-down is pure velvet."</p>
+          <div class="testimonial-author">— Alexandre V., Paris</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">"Velvet Rose Noir feels like wearing liquid silk. The packaging and presentation rival the oldest Parisian maisons."</p>
+          <div class="testimonial-author">— Sophia M., London</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">"Ambre Céleste has become my signature. Every time I wear it, someone asks what I am wearing."</p>
+          <div class="testimonial-author">— Tariq A., Dubai</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="newsletter-box">
+        <span class="section-eyebrow">NOIRÉ Privé</span>
+        <h2 class="section-title">Join the Inner Circle</h2>
+        <p class="section-subtitle">Receive private invitations to limited-edition releases and 15% off your first order.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="nav-logo">
+            <span class="nav-logo-main">NOIRÉ</span>
+            <span class="nav-logo-sub">Parfums de Luxe</span>
+          </div>
+          <p class="footer-desc">Haute parfumerie crafted in Grasse, France. Timeless extraits de parfum designed for those who command presence.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Collections</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html">All Fragrances</a></li>
+            <li><a href="shop.html?category=Men">Men's Perfumes</a></li>
+            <li><a href="shop.html?category=Women">Women's Perfumes</a></li>
+            <li><a href="shop.html?category=Unisex">Unisex Extraits</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Maison</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Heritage</a></li>
+            <li><a href="contact.html">Contact Concierge</a></li>
+            <li><a href="cart.html">Shopping Bag</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Boutique</h4>
+          <ul class="footer-links">
+            <li>24 Rue du Faubourg Saint-Honoré, Paris</li>
+            <li>concierge@noireperfumes.com</li>
+            <li>+33 1 42 68 55 00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 NOIRÉ PERFUMES. All rights reserved.</span>
+        <span>Crafted with Excellence</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
