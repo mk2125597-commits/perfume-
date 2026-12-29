@@ -1,5 +1,5 @@
 /* ==========================================================================
-   NOIRÉ PERFUMES — Main UI, Filtering, Quick-View, Forms & Page Controllers
+   EDENROBE — Main UI, Filtering, Quick-View, Forms & Page Controllers
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -495,7 +495,7 @@ function initNewsletterForm() {
       showToast('Please enter a valid email address.');
       return;
     }
-    showToast('Welcome to NOIRÉ Privé. Your 15% privilege code: NOIRE15');
+    showToast('Welcome to EDENROBE Privé. Your 15% privilege code: NOIRE15');
     form.reset();
   });
 }
